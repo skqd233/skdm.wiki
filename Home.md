@@ -19,4 +19,5 @@
 #### 王静楠：完成数据库中表的设计，以及编写本次评审PPT
 #### 张超：学习前端开发技术，完成需求分析文档中文档介绍和产品介绍的编写，以及Github上Wiki和Gitee内容的编写
 ### 成果物
+#### https://gitee.com/hahadm/hahadm/tree/master/%E5%93%88%E5%93%88%E7%AD%BE%E5%88%B0%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%BF%AD%E4%BB%A3
  
